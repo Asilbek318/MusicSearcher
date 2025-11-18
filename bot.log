@@ -1,0 +1,184 @@
+2025-11-18 19:49:32,640 - __main__ - INFO - 🎵 Music Finder Bot started successfully!
+2025-11-18 19:49:32,640 - __main__ - INFO - Security features: Rate limiting (3s), File validation, Size limits
+2025-11-18 19:49:32,640 - __main__ - INFO - Admin mode enabled for 1 admin(s)
+2025-11-18 19:49:32,641 - aiogram.dispatcher - INFO - Start polling
+2025-11-18 19:49:32,753 - aiogram.dispatcher - INFO - Run polling for bot @MusicSaverUz_bot id=7777178128 - 'MusicBot⭐(Premium)'
+2025-11-18 19:49:39,140 - aiogram.event - INFO - Update id=960609144 is handled. Duration 363 ms by bot id=7777178128
+2025-11-18 19:49:47,122 - aiogram.event - INFO - Update id=960609145 is handled. Duration 2158 ms by bot id=7777178128
+2025-11-18 19:49:51,847 - aiogram.event - INFO - Update id=960609146 is handled. Duration 3065 ms by bot id=7777178128
+2025-11-18 19:49:56,396 - __main__ - INFO - Starting download: https://www.youtube.com/watch?v=SGwVt8TBLj4 as mp3_320
+2025-11-18 19:50:04,747 - __main__ - ERROR - ❌ Download exception: ERROR: Postprocessing: ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location
+Traceback (most recent call last):
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3614, in process_info
+    replace_info_dict(self.post_process(dl_filename, info_dict, files_to_move))
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3800, in post_process
+    info = self.run_all_pps('post_process', info, additional_pps=info.get('__postprocessors'))
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3782, in run_all_pps
+    info = self.run_pp(pp, info)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3760, in run_pp
+    files_to_delete, infodict = pp.run(infodict)
+                                ~~~~~~^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\common.py", line 23, in run
+    ret = func(self, info, *args, **kwargs)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\common.py", line 128, in wrapper
+    return func(self, info)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\ffmpeg.py", line 483, in run
+    filecodec = self.get_audio_codec(path)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\ffmpeg.py", line 231, in get_audio_codec
+    raise PostProcessingError('ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location')
+yt_dlp.utils.PostProcessingError: ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Telegram bot loyihalar\MusicFinder\Music.py", line 274, in download
+    info = ydl.extract_info(url, download=True)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1685, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1696, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1852, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1911, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3089, in process_video_result
+    self.process_info(new_info)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 189, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3616, in process_info
+    self.report_error(f'Postprocessing: {err}')
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1154, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1093, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: Postprocessing: ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location
+2025-11-18 19:50:04,781 - __main__ - INFO - ⚠️ Found file after error: downloads\SGwVt8TBLj4.webm
+2025-11-18 19:50:06,918 - __main__ - INFO - Cleaned up: downloads\SGwVt8TBLj4.webm
+2025-11-18 19:50:06,918 - __main__ - INFO - ✅ Successful download for user 9b603deef2b87a82
+2025-11-18 19:50:06,918 - aiogram.event - INFO - Update id=960609147 is handled. Duration 10821 ms by bot id=7777178128
+2025-11-18 19:50:31,787 - __main__ - INFO - Starting download: https://www.youtube.com/watch?v=SGwVt8TBLj4 as mp3_128
+2025-11-18 19:50:40,958 - __main__ - ERROR - ❌ Download exception: ERROR: Postprocessing: ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location
+Traceback (most recent call last):
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3614, in process_info
+    replace_info_dict(self.post_process(dl_filename, info_dict, files_to_move))
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3800, in post_process
+    info = self.run_all_pps('post_process', info, additional_pps=info.get('__postprocessors'))
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3782, in run_all_pps
+    info = self.run_pp(pp, info)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3760, in run_pp
+    files_to_delete, infodict = pp.run(infodict)
+                                ~~~~~~^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\common.py", line 23, in run
+    ret = func(self, info, *args, **kwargs)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\common.py", line 128, in wrapper
+    return func(self, info)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\ffmpeg.py", line 483, in run
+    filecodec = self.get_audio_codec(path)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\postprocessor\ffmpeg.py", line 231, in get_audio_codec
+    raise PostProcessingError('ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location')
+yt_dlp.utils.PostProcessingError: ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Telegram bot loyihalar\MusicFinder\Music.py", line 274, in download
+    info = ydl.extract_info(url, download=True)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1685, in extract_info
+    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1696, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1852, in __extract_info
+    return self.process_ie_result(ie_result, download, extra_info)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1911, in process_ie_result
+    ie_result = self.process_video_result(ie_result, download=download)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3089, in process_video_result
+    self.process_info(new_info)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 189, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 3616, in process_info
+    self.report_error(f'Postprocessing: {err}')
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1154, in report_error
+    self.trouble(f'{self._format_err("ERROR:", self.Styles.ERROR)} {message}', *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SmartSystem\AppData\Local\Programs\Python\Python313\Lib\site-packages\yt_dlp\YoutubeDL.py", line 1093, in trouble
+    raise DownloadError(message, exc_info)
+yt_dlp.utils.DownloadError: ERROR: Postprocessing: ffprobe and ffmpeg not found. Please install or provide the path using --ffmpeg-location
+2025-11-18 19:50:40,961 - __main__ - INFO - ⚠️ Found file after error: downloads\SGwVt8TBLj4.webm
+2025-11-18 19:50:42,589 - __main__ - INFO - Cleaned up: downloads\SGwVt8TBLj4.webm
+2025-11-18 19:50:42,590 - __main__ - INFO - ✅ Successful download for user 9b603deef2b87a82
+2025-11-18 19:50:42,590 - aiogram.event - INFO - Update id=960609148 is handled. Duration 13842 ms by bot id=7777178128
+2025-11-18 19:50:47,846 - __main__ - INFO - Starting download: https://www.youtube.com/watch?v= as mp3_192
+2025-11-18 19:50:49,467 - __main__ - ERROR - ❌ No file found for 
+2025-11-18 19:50:49,601 - aiogram.event - INFO - Update id=960609149 is handled. Duration 2049 ms by bot id=7777178128
+2025-11-18 19:50:56,004 - __main__ - INFO - Starting download: https://www.youtube.com/watch?v=SGwVt8TBLj4 as m4a_256
+2025-11-18 19:51:04,260 - __main__ - INFO - ✅ Found converted file: downloads/SGwVt8TBLj4.m4a
+2025-11-18 19:51:05,929 - __main__ - INFO - Cleaned up: downloads\SGwVt8TBLj4.m4a
+2025-11-18 19:51:05,930 - __main__ - INFO - ✅ Successful download for user 9b603deef2b87a82
+2025-11-18 19:51:05,930 - aiogram.event - INFO - Update id=960609150 is handled. Duration 10233 ms by bot id=7777178128
+2025-11-18 19:51:15,343 - __main__ - INFO - Starting download: https://www.youtube.com/watch?v= as mp3_192
+2025-11-18 19:51:16,976 - __main__ - ERROR - ❌ No file found for 
+2025-11-18 19:51:17,217 - aiogram.event - INFO - Update id=960609151 is handled. Duration 2422 ms by bot id=7777178128
+2025-11-18 19:51:25,097 - aiogram.dispatcher - INFO - Polling stopped
+2025-11-18 19:51:25,098 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2025-11-18 19:51:25,098 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7777178128)
+2025-11-18 19:51:25,356 - aiogram.dispatcher - INFO - Polling stopped for bot @MusicSaverUz_bot id=7777178128 - 'MusicBot⭐(Premium)'
+2025-11-18 19:51:25,358 - __main__ - INFO - Bot stopped by user
+2025-11-18 19:58:35,019 - __main__ - INFO - 🎵 Music Finder Bot started successfully!
+2025-11-18 19:58:35,019 - __main__ - INFO - Security features: Rate limiting (3s), File validation, Size limits
+2025-11-18 19:58:35,020 - __main__ - INFO - Admin mode enabled for 1 admin(s)
+2025-11-18 19:58:35,020 - aiogram.dispatcher - INFO - Start polling
+2025-11-18 19:58:35,142 - aiogram.dispatcher - INFO - Run polling for bot @MusicSaverUz_bot id=7777178128 - 'MusicBot(Premium)'
+2025-11-18 19:58:56,107 - aiogram.event - INFO - Update id=960609152 is handled. Duration 462 ms by bot id=7777178128
+2025-11-18 19:58:57,186 - aiogram.event - INFO - Update id=960609153 is handled. Duration 176 ms by bot id=7777178128
+2025-11-18 19:59:04,506 - aiogram.event - INFO - Update id=960609154 is handled. Duration 157 ms by bot id=7777178128
+2025-11-18 19:59:29,101 - aiogram.event - INFO - Update id=960609155 is handled. Duration 2486 ms by bot id=7777178128
+2025-11-18 19:59:33,686 - aiogram.event - INFO - Update id=960609156 is handled. Duration 2688 ms by bot id=7777178128
+2025-11-18 19:59:38,705 - __main__ - INFO - Starting download: https://www.youtube.com/watch?v=pVbTjZ7nIuI as m4a_256
+2025-11-18 19:59:49,684 - __main__ - INFO - ✅ Found converted file: downloads/pVbTjZ7nIuI.m4a
+2025-11-18 19:59:51,802 - __main__ - INFO - Cleaned up: downloads\pVbTjZ7nIuI.m4a
+2025-11-18 19:59:51,802 - __main__ - INFO - ✅ Successful download for user 9b603deef2b87a82
+2025-11-18 19:59:51,802 - aiogram.event - INFO - Update id=960609157 is handled. Duration 13440 ms by bot id=7777178128
+2025-11-18 20:00:12,417 - aiogram.event - INFO - Update id=960609158 is handled. Duration 140 ms by bot id=7777178128
+2025-11-18 20:00:18,888 - aiogram.event - INFO - Update id=960609159 is handled. Duration 252 ms by bot id=7777178128
+2025-11-18 20:00:35,142 - aiogram.event - INFO - Update id=960609160 is handled. Duration 1071 ms by bot id=7777178128
+2025-11-18 20:01:47,912 - aiogram.event - INFO - Update id=960609161 is handled. Duration 177 ms by bot id=7777178128
+2025-11-18 20:01:54,463 - aiogram.event - INFO - Update id=960609162 is handled. Duration 2324 ms by bot id=7777178128
+2025-11-18 20:01:59,623 - aiogram.event - INFO - Update id=960609163 is handled. Duration 404 ms by bot id=7777178128
+2025-11-18 20:11:16,064 - aiogram.dispatcher - INFO - Polling stopped
+2025-11-18 20:11:16,065 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2025-11-18 20:11:16,065 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7777178128)
+2025-11-18 20:11:16,328 - aiogram.dispatcher - INFO - Polling stopped for bot @MusicSaverUz_bot id=7777178128 - 'MusicBot(Premium)'
+2025-11-18 20:11:16,332 - __main__ - INFO - Bot stopped by user
+2025-11-18 20:11:20,265 - __main__ - INFO - 🎵 Music Finder Bot started successfully!
+2025-11-18 20:11:20,265 - __main__ - INFO - Security features: Rate limiting (3s), File validation, Size limits
+2025-11-18 20:11:20,265 - __main__ - INFO - Admin mode enabled for 1 admin(s)
+2025-11-18 20:11:20,265 - __main__ - INFO - Max duration: 50 minutes
+2025-11-18 20:11:20,265 - __main__ - INFO - Max file size: 100MB
+2025-11-18 20:11:20,266 - aiogram.dispatcher - INFO - Start polling
+2025-11-18 20:11:20,387 - aiogram.dispatcher - INFO - Run polling for bot @MusicSaverUz_bot id=7777178128 - 'MusicBot(Premium)'
+2025-11-18 20:11:28,231 - aiogram.event - INFO - Update id=960609164 is handled. Duration 386 ms by bot id=7777178128
+2025-11-18 20:11:31,226 - aiogram.event - INFO - Update id=960609165 is handled. Duration 156 ms by bot id=7777178128
+2025-11-18 20:11:38,206 - __main__ - INFO - New user added: 8103259596
+2025-11-18 20:11:38,206 - __main__ - INFO - User started bot: 9b603deef2b87a82
+2025-11-18 20:11:38,365 - aiogram.event - INFO - Update id=960609166 is handled. Duration 160 ms by bot id=7777178128
+2025-11-18 20:11:42,311 - aiogram.event - INFO - Update id=960609167 is handled. Duration 144 ms by bot id=7777178128
+2025-11-18 20:11:55,686 - aiogram.event - INFO - Update id=960609168 is handled. Duration 2256 ms by bot id=7777178128
+2025-11-18 20:11:58,964 - aiogram.event - INFO - Update id=960609169 is handled. Duration 529 ms by bot id=7777178128
+2025-11-18 20:12:00,761 - aiogram.event - INFO - Update id=960609170 is handled. Duration 372 ms by bot id=7777178128
+2025-11-18 20:12:04,996 - aiogram.event - INFO - Update id=960609171 is handled. Duration 2715 ms by bot id=7777178128
+2025-11-18 20:12:47,293 - aiogram.dispatcher - INFO - Polling stopped
+2025-11-18 20:12:47,294 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2025-11-18 20:12:47,294 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7777178128)
+2025-11-18 20:12:47,559 - aiogram.dispatcher - INFO - Polling stopped for bot @MusicSaverUz_bot id=7777178128 - 'MusicBot(Premium)'
+2025-11-18 20:12:47,561 - __main__ - INFO - Bot stopped by user
